@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(netstat -ano)",
+      "Bash(curl -s http://localhost:3001/)",
+      "Bash(powershell -Command \"Stop-Process -Id 22280 -Force\")"
+    ]
+  }
+}

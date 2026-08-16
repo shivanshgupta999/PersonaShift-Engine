@@ -1,0 +1,28 @@
+{
+  "name": "persona-sim-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.26.1",
+    "recharts": "2.12.7",
+    "swr": "2.2.5"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.0.0",
+    "@testing-library/jest-dom": "6.4.8",
+    "@testing-library/dom": "10.4.0",
+    "@vitejs/plugin-react": "4.3.1",
+    "jsdom": "24.1.1",
+    "vite": "5.4.2",
+    "vitest": "2.0.5"
+  }
+}
